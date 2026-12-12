@@ -1,18 +1,25 @@
 # Job Portal Management System
-Starter backend project using Java 17, Spring Boot, Spring Web, Spring Data JPA, Spring Security, Validation and MySQL.
+
+A Job Portal Management System built using Java 17, Spring Boot, Spring Web, Spring Data JPA, Spring Security, Validation and MySQL.
 
 ## Requirements
 - JDK 17
-- Eclipse with Spring Tools or Maven support
+- Eclipse with Spring Tools (STS)
+- Maven
 - MySQL 8+
 
-## Database setup
-The application uses database `jobportal_db`. Set the `DB_PASSWORD` environment variable to your MySQL password. Never commit credentials to GitHub.
+## Database Setup
+The application uses the database `payment_db`.
 
-## Run in Eclipse
-Import as an Existing Maven Project, wait for Maven dependencies to download, then right-click `JobPortalApplication.java` > Run As > Spring Boot App.
+Set the `DB_PASSWORD` environment variable to your MySQL password. Never commit database credentials to GitHub.
 
-Test `GET http://localhost:8080/`.
+## Run in Eclipse (STS)
+1. Import the project as an Existing Maven Project.
+2. Wait for Maven dependencies to download.
+3. Open `JobPortalApplication.java`.
+4. Right-click and select Run As → Spring Boot App.
 
-## Project status
-This is a starter scaffold. Authentication, authorization rules, registration/login, job CRUD and application workflows still need to be implemented and tested.
+Test URL: `http://localhost:9090/`
+
+## Project Status
+This is a starter project. Authentication, registration, login, job CRUD and application workflows need to be implemented and tested.
